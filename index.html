@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>143q — self-taught developer</title>
+  <meta name="description" content="143q — a self-taught developer building small, hand-written things for the web with HTML, CSS and JavaScript.">
+  <meta name="theme-color" content="#07080c">
+  <meta property="og:title" content="143q — self-taught developer">
+  <meta property="og:description" content="Small, hand-written things for the web. HTML, CSS and JavaScript — no templates.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c9f24e'/%3E%3Ctext x='32' y='40' font-family='monospace' font-size='19' font-weight='700' text-anchor='middle' fill='%2307080c'%3E143q%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html">143q<span class="brand-cursor">_</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#now">Now</a>
+      <a class="nav-github" href="https://github.com/143q" target="_blank" rel="noreferrer">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="pulse"></span> self-taught developer</p>
+        <h1>Hi, I'm <span class="grad">143q</span>.<br>I build small things for the web.</h1>
+        <p class="lead">Learning by shipping: hand-written HTML, CSS and JavaScript. No templates, no page builders — just code I can explain line by line.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">See my work</a>
+          <a class="btn btn-ghost" href="https://github.com/143q" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal" aria-label="A short JavaScript object describing me">
+        <div class="card-bar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <em>dev.js</em>
+        </div>
+        <pre><code><span class="c-key">const</span> dev <span class="c-op">=</span> {
+  handle: <span class="c-str">"143q"</span>,
+  focus: <span class="c-str">"web development"</span>,
+  stack: [<span class="c-str">"HTML"</span>, <span class="c-str">"CSS"</span>, <span class="c-str">"JS"</span>],
+  currently: <span class="c-str">"building projects"</span>,
+  learning: <span class="c-bool">true</span>
+};<span class="caret" aria-hidden="true"></span></code></pre>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">01 — about</p>
+        <h2>Learning in public, one build at a time.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <p>I'm <strong>143q</strong>, a self-taught developer. I learn best by making real things instead of collecting tutorials, so this site is part portfolio and part workshop.</p>
+          <p>Everything here is hand-written: the layout, the styles, the little apps. Right now I'm getting sharper at JavaScript fundamentals, responsive CSS, and actually finishing what I start.</p>
+          <p>When I'm not building, I'm usually reading source code, breaking things, and figuring out why they broke.</p>
+        </div>
+        <aside class="facts reveal">
+          <div class="fact"><span>Focus</span><strong>Frontend &amp; the web</strong></div>
+          <div class="fact"><span>Stack</span><strong>HTML · CSS · JavaScript</strong></div>
+          <div class="fact"><span>Tools</span><strong>Git · GitHub · VS Code</strong></div>
+          <div class="fact"><span>Status</span><strong class="status"><i></i>Building &amp; learning</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">02 — projects</p>
+        <h2>Small apps, actually finished.</h2>
+      </div>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-top"><span class="project-num">01</span><span class="project-tag">demo</span></div>
+          <h3>Calculator</h3>
+          <p>A keyboard-friendly calculator with a real display, operator chaining and a clean keypad. Built to practice state and event handling.</p>
+          <ul class="chips"><li>HTML</li><li>CSS</li><li>JS</li></ul>
+          <div class="project-links">
+            <a href="projects/calculator.html">Live demo ↗</a>
+            <a href="https://github.com/143q/143q.github.io" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top"><span class="project-num">02</span><span class="project-tag">demo</span></div>
+          <h3>To-do List</h3>
+          <p>A tiny task manager that survives a refresh. Add, complete, filter and clear tasks — all saved in localStorage.</p>
+          <ul class="chips"><li>DOM</li><li>localStorage</li><li>CSS</li></ul>
+          <div class="project-links">
+            <a href="projects/todo.html">Live demo ↗</a>
+            <a href="https://github.com/143q/143q.github.io" target="_blank" rel="noreferrer">Source</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-top"><span class="project-num">03</span><span class="project-tag">this site</span></div>
+          <h3>Portfolio</h3>
+          <p>No frameworks, no templates. Responsive layout, a dark theme, and just enough JavaScript for the details. The whole site is the project.</p>
+          <ul class="chips"><li>responsive</li><li>a11y</li><li>hand-written</li></ul>
+          <div class="project-links">
+            <a href="https://github.com/143q/143q.github.io" target="_blank" rel="noreferrer">View source ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="now" class="section">
+      <div class="section-head reveal">
+        <p class="kicker">03 — now</p>
+        <h2>What I'm focused on right now.</h2>
+      </div>
+      <ul class="now-list">
+        <li class="reveal">
+          <span class="now-index">01</span>
+          <div><h3>JavaScript fundamentals</h3><p>Arrays, objects, the DOM and events — writing them until they stick.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="now-index">02</span>
+          <div><h3>Responsive CSS</h3><p>Layouts that work on a phone, a laptop and everything in between.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="now-index">03</span>
+          <div><h3>Shipping small projects</h3><p>Finished beats perfect. Two apps live now, more on the way.</p></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section contact">
+      <div class="contact-card reveal">
+        <p class="kicker">04 — contact</p>
+        <h2>Got something small to build?</h2>
+        <p>I'm always up for a project, a code review, or a nudge in the right direction. GitHub is the best place to reach me.</p>
+        <a class="btn btn-primary" href="https://github.com/143q" target="_blank" rel="noreferrer">Say hi on GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> 143q · built by hand with HTML, CSS &amp; JS</p>
+    <a href="https://github.com/143q/143q.github.io" target="_blank" rel="noreferrer">View source ↗</a>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
